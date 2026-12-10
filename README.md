@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iiest-shibpur-resume-template?ref=github)
 
-![IIEST Shibpur Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2595f-9841-739c-b773-70005569d1cf/1796801463681.webp)
+![IIEST Shibpur Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2595f-9841-739c-b773-70005569d1cf/1796801463681.webp)
 
 [Download the sample PDF](iiest-shibpur-resume-template.pdf)
 
